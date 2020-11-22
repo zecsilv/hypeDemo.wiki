@@ -4,4 +4,4 @@
 
 [Apresentação Projeto](https://github.com/zecsilv/hypeDemo/blob/master/README-AppProjeto.pdf)
 
-[Relatório Final com documentação] (https://github.com/zecsilv/hypeDemo/blob/master/RelatorioFinal.pdf)
+[Relatório Final Detalhado](https://github.com/zecsilv/hypeDemo/blob/master/RelatorioFinal.pdf)
